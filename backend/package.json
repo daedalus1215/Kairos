@@ -8,6 +8,7 @@
     "build": "nest build",
     "format": "prettier --write \"src/**/*.ts\"",
     "format:check": "prettier --check \"src/**/*.ts\"",
+    "audit:prod": "npm audit --omit=dev",
     "start": "cross-env NODE_ENV=development nest start",
     "dev": "cross-env NODE_ENV=development ts-node -r tsconfig-paths/register src/main.ts",
     "dev:watch": "cross-env NODE_ENV=development nest start --watch",
